@@ -1,0 +1,56 @@
+.header {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px;
+    background: #0a3d62;
+    color: white;
+}
+
+.landing {
+    padding: 80px;
+    text-align: center;
+}
+
+.footer {
+    text-align: center;
+    padding: 10px;
+    background: #dcdde1;
+}
+
+.layout {
+    display: flex;
+}
+
+.sidebar {
+    width: 220px;
+    background: #1e272e;
+    padding: 15px;
+}
+
+.sidebar button {
+    width: 100%;
+    margin-bottom: 10px;
+}
+
+.content {
+    padding: 20px;
+    width: 100%;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 0 5px #ccc;
+}
+
+.card span {
+    font-size: 24px;
+    font-weight: bold;
+}
